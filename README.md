@@ -25,4 +25,4 @@ I like taking an attack apart and then building the detection or the hardening t
 
 ### 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/<linkedin>) · open an issue on any repo
+[LinkedIn](https://www.linkedin.com/in/amin-kavari-aa8989137) · open an issue on any repo
